@@ -1,1 +1,2 @@
-# Erikthaboyyy.github.io
+# Erik Pellegrino
+game writer
